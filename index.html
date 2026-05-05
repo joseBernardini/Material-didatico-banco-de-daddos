@@ -34,7 +34,6 @@
     line-height: 1.65;
   }
 
-  /* NAV */
   nav {
     background: var(--primary);
     padding: 0 24px;
@@ -51,7 +50,6 @@
   }
   .nav-links a:hover { background: rgba(255,255,255,0.15); color: #fff; }
 
-  /* HERO */
   .hero {
     background: linear-gradient(135deg, #1a3a5c 0%, #2e6da4 60%, #4a9fd4 100%);
     color: #fff; text-align: center; padding: 52px 24px 44px;
@@ -64,10 +62,8 @@
     border-radius: 20px; padding: 4px 14px; font-size: .82rem; color: #fff;
   }
 
-  /* MAIN */
   main { max-width: 960px; margin: 0 auto; padding: 32px 16px 60px; }
 
-  /* SECTION TITLES */
   .section-title {
     font-size: 1.18rem; font-weight: 700; color: var(--primary);
     margin: 36px 0 16px; display: flex; align-items: center; gap: 10px;
@@ -76,7 +72,6 @@
     content: ''; flex: 1; height: 2px; background: var(--border); border-radius: 2px;
   }
 
-  /* CARDS */
   .card {
     background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
     padding: 22px 24px; margin-bottom: 14px; border: 1.5px solid var(--border);
@@ -91,7 +86,6 @@
   .card ul { padding-left: 18px; }
   .card li { margin-bottom: 4px; }
 
-  /* TAGS */
   .tag {
     display: inline-block; background: var(--tag-bg); color: var(--tag-text);
     border-radius: 6px; padding: 2px 9px; font-size: .78rem; font-weight: 600;
@@ -101,13 +95,11 @@
   .tag.green { background: #e8f5ee; color: #1a7a4a; }
   .tag.orange { background: #fef4e4; color: #b7560a; }
 
-  /* TABLE */
   .tbl { width:100%; border-collapse: collapse; font-size: .9rem; margin-top: 8px; }
   .tbl th { background: var(--accent); color: #fff; padding: 8px 10px; text-align: left; font-weight: 600; }
   .tbl td { padding: 7px 10px; border-bottom: 1px solid var(--border); }
   .tbl tr:nth-child(even) td { background: var(--soft); }
 
-  /* HIGHLIGHT BOX */
   .hbox {
     border-left: 4px solid var(--accent2); background: var(--soft);
     border-radius: 0 10px 10px 0; padding: 12px 16px; margin: 10px 0;
@@ -117,7 +109,6 @@
   .hbox.danger { border-color: #c0392b; background: #fdecea; }
   .hbox.ok { border-color: #1a7a4a; background: #e8f5ee; }
 
-  /* BUTTONS */
   .btn {
     display: inline-flex; align-items: center; gap: 8px;
     padding: 11px 22px; border-radius: 10px; font-size: .95rem; font-weight: 600;
@@ -134,11 +125,9 @@
 
   .btn-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px; }
 
-  /* GRID */
   .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   @media(max-width:640px) { .grid2 { grid-template-columns: 1fr; } }
 
-  /* QUIZ */
   #quiz-section { display: none; }
   .quiz-container {
     background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
@@ -176,13 +165,11 @@
   .result-bar { width: 100%; height: 14px; background: var(--border); border-radius: 7px; margin: 14px 0; overflow: hidden; }
   .result-fill { height: 100%; border-radius: 7px; background: linear-gradient(90deg, var(--accent), var(--accent2)); transition: width 1s ease; }
 
-  /* FOOTER */
   footer {
     background: var(--primary); color: rgba(255,255,255,.6); text-align: center;
     padding: 18px; font-size: .82rem;
   }
 
-  /* accordion */
   .acc-btn {
     width: 100%; text-align: left; background: var(--soft); border: 1.5px solid var(--border);
     border-radius: 10px; padding: 13px 16px; font-size: .97rem; font-weight: 600;
@@ -195,7 +182,6 @@
   .acc-content.open { display: block; animation: fadeUp .2s; }
   .acc-wrap { margin-bottom: 8px; }
 
-  /* DOWNLOAD BAR */
   .dl-bar {
     background: linear-gradient(90deg, #1a5276, #2e6da4);
     border-radius: var(--radius); padding: 20px 24px;
@@ -232,11 +218,9 @@
   </div>
 </div>
 
-<!-- SITE DE ESTUDOS -->
 <div id="study-section">
 <main>
 
-  <!-- RESUMO RÁPIDO -->
   <div class="section-title" id="resumo">⚡ Resumo Rápido</div>
   <div class="grid2">
     <div class="card">
@@ -252,7 +236,6 @@
     </div>
   </div>
 
-  <!-- ESTRUTURA -->
   <div class="section-title" id="conceitos">🏗️ Estrutura do BD</div>
   <div class="card">
     <h3>🗂️ BD, Tabela, Registro e Campo — A Analogia do Arquivo</h3>
@@ -265,7 +248,6 @@
     </table>
   </div>
 
-  <!-- TIPOS DE CAMPOS -->
   <div class="section-title">📋 Tipos de Campos</div>
   <div class="card">
     <h3>🔡 Tipos de Dados disponíveis</h3>
@@ -284,7 +266,6 @@
     </table>
   </div>
 
-  <!-- NOMENCLATURA -->
   <div class="section-title">✏️ Nomenclatura de Campos</div>
   <div class="card">
     <h3>📌 Boas Práticas — Regras Obrigatórias</h3>
@@ -310,7 +291,6 @@
     </div>
   </div>
 
-  <!-- CHAVES -->
   <div class="section-title" id="chaves">🔑 Chaves: PK, FK e Candidata</div>
   <div class="card">
     <h3>🔑 Tipos de Chave</h3>
@@ -353,7 +333,6 @@
     </div>
   </div>
 
-  <!-- ÍNDICES -->
   <div class="section-title">📈 Campos Indexados</div>
   <div class="card">
     <h3>⚡ Como funcionam os Índices</h3>
@@ -377,7 +356,6 @@
     </div>
   </div>
 
-  <!-- SGBD -->
   <div class="section-title" id="sgbd">🖥️ SGBD</div>
   <div class="card">
     <h3>🖥️ O que é SGBD?</h3>
@@ -408,7 +386,6 @@
     </table>
   </div>
 
-  <!-- REDUNDÂNCIA -->
   <div class="section-title">⚠️ Redundância e Inconsistência</div>
   <div class="grid2">
     <div class="card">
@@ -423,7 +400,6 @@
     </div>
   </div>
 
-  <!-- EXEMPLOS SGBD -->
   <div class="section-title">🛠️ Exemplos de SGBD</div>
   <div class="card">
     <h3>🛠️ Sistemas do Mercado</h3>
@@ -435,7 +411,6 @@
     <span class="tag">Oracle</span>
   </div>
 
-  <!-- MATERIAIS E AÇÕES -->
   <div class="section-title" id="materiais">📥 Quiz</div>
   
 
@@ -450,7 +425,6 @@
 </main>
 </div>
 
-<!-- QUIZ SECTION -->
 <div id="quiz-section">
 <main>
   <div class="quiz-container" id="quiz-box">
@@ -487,9 +461,7 @@
 </footer>
 
 <script>
-// ===================== PDF DOWNLOAD =====================
 function downloadPDF() {
-  // Gerar PDF inline via jsPDF CDN
   const script = document.createElement('script');
   script.src = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
   script.onload = function() {
@@ -596,7 +568,6 @@ function gerarPDFInline() {
     doc.setDrawColor(...azulM); doc.line(m, y, m+cw, y); y += 4;
   }
 
-  // ---- CAPA ----
   doc.setFillColor(...azul);
   doc.rect(0, 0, 210, 60, 'F');
   doc.setFillColor(...azulM);
@@ -619,7 +590,6 @@ function gerarPDFInline() {
   topicos.forEach(t => { doc.text('•  '+t, m+3, y); y+=7; });
   doc.addPage(); y=15;
 
-  // ---- BLOCO 1 ----
   titulo('1. O QUE E BANCO DE DADOS?');
   paragrafo('Banco de dados (BD) e uma colecao organizada de informacoes relacionadas entre si com um proposito definido. Tornaram-se a peca principal dos sistemas de informacao nas ultimas decadas.');
   paragrafo('Normalmente existem por anos sem alteracoes estruturais, desde que atendam as necessidades dos usuarios.');
@@ -628,19 +598,16 @@ function gerarPDFInline() {
   paragrafo('FLUXO FUNDAMENTAL:  Dados → Processamento → Informacao');
   linha();
 
-  // ---- BLOCO 2 ----
   titulo('2. ESTRUTURA DO BD');
   tabelaSimples(['Elemento','Analogia','Definicao'], [['Banco de Dados','Arquivo de aco (armario)','Conjunto de todas as tabelas relacionadas'],['Tabela','Gaveta (ex: Clientes)','Agrupa dados da mesma categoria'],['Registro','Ficha completa de 1 cliente','Uma linha — uma ocorrencia completa'],['Campo','Linha em branco da ficha','Uma coluna — atributo com tipo e tamanho']], [40, 55, 85]);
   linha();
 
-  // ---- BLOCO 3 ----
   titulo('3. TIPOS DE CAMPOS');
   tabelaSimples(['Tipo','Uso','Tamanho'], [['Texto','Alfanumerico, nomes, IDs','Ate 255 chars'],['Memorando','Textos longos, rich text','Ate 1 GB'],['Numero','Calculos matematicos','1, 2, 4 ou 8 bytes'],['Data/Hora','Datas e horas combinadas','8 bytes'],['Moeda','Valores monetarios','8 bytes'],['Num. Automatica','ID unico autogerado (PK ideal)','4 bytes'],['Sim/Nao','Booleanos (Verdadeiro/Falso)','1 bit'],['Objeto OLE','Arquivos externos, imagens','Ate 1 GB'],['Anexo','Imagens digitais, binarios','Ate 2 GB'],['Hiperlink','URLs, links web','Ate 1 GB']], [45, 80, 55]);
   linha();
 
   novaPagina();
 
-  // ---- BLOCO 4 ----
   titulo('4. NOMENCLATURA DE CAMPOS — BOAS PRATICAS');
   subtitulo('Regras Obrigatorias');
   paragrafo('CORRETO: cli_NomeCliente | prod_CodigoProd_PK | vend_CodigoProd_FK');
@@ -648,13 +615,11 @@ function gerarPDFInline() {
   paragrafo('Padrao recomendado: prefixo da tabela + nome sem acento/espaco/cedilha + sufixo de chave (_PK ou _FK)');
   linha();
 
-  // ---- BLOCO 5 ----
   titulo('5. CHAVES: PK, FK E CANDIDATA');
   tabelaSimples(['Tipo de Chave','Definicao','Exemplo'], [['Chave Primaria (PK)','Identifica unicamente cada linha. Nao pode ser nula nem repetida.','cli_Codigo_PK'],['Chave Estrangeira (FK)','Campo PK em outra tabela — cria relacionamento.','prod_CodigoGrupo_FK'],['Chave Candidata','Campo com unicidade natural que poderia ser PK mas nao e.','CPF, CNPJ'],['PK Composta','PK com 2+ colunas combinadas. Usada em tabelas associativas.','NrVenda + CodigoProd']], [45, 95, 40]);
   paragrafo('ATENCAO: Atributos que podem se repetir no mundo real (ex: Nome) JAMAIS devem ser PK!');
   linha();
 
-  // ---- BLOCO 6 ----
   titulo('6. CAMPOS INDEXADOS');
   paragrafo('Indices funcionam como o indice de um livro: dizem ao SGBD onde cada dado esta, evitando Seq Scan (varrredura sequencial linha a linha).');
   paragrafo('SEQ SCAN: ocorre quando uma consulta SQL nao usa nenhum indice e percorre toda a tabela. Pode travar o banco!');
@@ -662,7 +627,6 @@ function gerarPDFInline() {
   paragrafo('CUIDADO: indices em excesso consomem muito espaco em disco e degradam INSERT, UPDATE e DELETE!');
   linha();
 
-  // ---- BLOCO 7 ----
   titulo('7. SGBD — SISTEMA DE GESTAO DE BASE DE DADOS');
   paragrafo('O SGBD e o software intermediario entre usuario/aplicacao e o banco de dados. O usuario NUNCA acessa o BD diretamente.');
   paragrafo('Funcoes: Inserir, editar e eliminar dados | Pesquisas | Relatorios | Compartilhamento | Reducao de redundancia e inconsistencia.');
@@ -670,12 +634,10 @@ function gerarPDFInline() {
   tabelaSimples(['Nivel','Descricao','Profissional'], [['Fisico','Onde os dados estao fisicamente (disco, servidor)','Infra / Sysadmin'],['Conceitual','Como os dados estao organizados (DER, tabelas)','Projetista / DBA'],['Visualizacao','O que o usuario final ve (telas, relatorios)','Analista / Dev']], [35, 100, 45]);
   linha();
 
-  // ---- BLOCO 8 ----
   titulo('8. PROFISSIONAIS DE BD');
   tabelaSimples(['Cargo','Funcao Principal'], [['BDA / DBA','Controla acesso, seguranca e coordena o uso do BD'],['Projetista','Identifica dados a armazenar e modela como serao representados (DER)'],['Analista / Programador','Cria sistemas que acessam os dados conforme a necessidade do usuario final']], [50, 130]);
   linha();
 
-  // ---- BLOCO 9 ----
   titulo('9. REDUNDANCIA E INCONSISTENCIA');
   subtitulo('Redundancia');
   paragrafo('Dados repetidos em mais de um lugar do sistema. Ex: endereco do cliente salvo em dois modulos diferentes.');
@@ -684,11 +646,9 @@ function gerarPDFInline() {
   paragrafo('O SGBD existe para REDUZIR redundancia e inconsistencia, garantindo integridade dos dados.');
   linha();
 
-  // ---- BLOCO 10 ----
   titulo('10. EXEMPLOS DE SGBD DO MERCADO');
   paragrafo('Microsoft SQL Server | Microsoft Access | MySQL | PostgreSQL | Firebird | Oracle');
 
-  // ---- RODAPE ----
   const totalPag = doc.getNumberOfPages();
   for (let p=1; p<=totalPag; p++) {
     doc.setPage(p);
@@ -703,7 +663,6 @@ function gerarPDFInline() {
   doc.save('Resumo_Banco_de_Dados.pdf');
 }
 
-// ===================== ACCORDION =====================
 function toggleAcc(btn) {
   const content = btn.nextElementSibling;
   const arrow = btn.querySelector('.arrow');
@@ -712,7 +671,6 @@ function toggleAcc(btn) {
   arrow.style.transform = isOpen ? '' : 'rotate(180deg)';
 }
 
-// ===================== QUIZ =====================
 function voltarSite() {
   document.getElementById('study-section').style.display='block';
   document.getElementById('quiz-section').style.display='none';
@@ -726,10 +684,8 @@ function iniciarQuiz() {
   window.scrollTo({top:0, behavior:'smooth'});
 }
 
-// ===================== BANCO DE QUESTÕES =====================
 const bancoQuizzes = [
 
-// VARIANTE 1
 [
   { q:"Um SGBD organiza informações de forma estruturada. Se compararmos um banco de dados a um arquivo de aço, onde as gavetas separam documentos por categorias, a 'gaveta', a 'ficha completa de 1 cliente' e as 'linhas em branco' da ficha representam, respectivamente:", opts:["Tabela, Registro e Campo","Campo, Registro e Tabela","Tabela, Campo e Registro","Registro, Tabela e Campo","SGBD, Tabela e Registro"], correta:0, just:"A gaveta = Tabela (agrupa por categoria), a ficha completa = Registro (uma linha completa), e as linhas em branco = Campo (atributos individuais com tipo e tamanho)." },
   { q:"Qual nomenclatura de campo está CORRETA segundo as boas práticas de bancos relacionais?", opts:["Codigo Produto","Data de Nascimento","Mês/Ano","cli_Endereco","cli_NomeCliente_PK"], correta:4, just:"cli_NomeCliente_PK está correto: usa prefixo (cli_), sem espaço, sem acento, sem cedilha, e com sufixo de chave (_PK). cli_Endereco tem cedilha (ç), Data de Nascimento tem espaços, Mês/Ano tem acento e barra." },
@@ -750,7 +706,6 @@ const bancoQuizzes = [
   { q:"Qual é a função principal do SGBD na arquitetura de um sistema?", opts:["Criar a interface visual para o usuário","Ser o intermediário entre aplicação/usuário e o banco de dados, gerenciando todas as operações","Compilar o código-fonte das aplicações","Gerenciar a rede de comunicação entre servidores","Realizar backups automáticos a cada hora"], correta:1, just:"O SGBD é a camada intermediária entre aplicações/usuários e o banco de dados. Todas as operações (inserir, consultar, alterar, deletar) passam pelo SGBD, que garante segurança, integridade e controle de acesso." }
 ],
 
-// VARIANTE 2
 [
   { q:"Em qual das situações abaixo ocorre corretamente o uso de uma Chave Estrangeira (FK)?", opts:["Quando dois campos da mesma tabela têm valores idênticos","Quando o campo de uma tabela referencia a Chave Primária de outra tabela","Quando a PK é duplicada dentro da mesma tabela","Quando dois registros têm o mesmo nome","Quando o SGBD gera automaticamente um valor único"], correta:1, just:"A FK ocorre quando um campo de uma tabela corresponde à PK de outra tabela, criando o relacionamento/vínculo entre elas. Ex: prod_CodigoGrupo_FK na tabela Produtos aponta para grup_CodigoGrupo_PK na tabela Grupos." },
   { q:"Uma empresa tem dois sistemas separados: o RH e o Financeiro. Ambos armazenam o endereço do funcionário. O funcionário muda de endereço e atualiza só no RH. O Financeiro envia o holerite para o endereço errado. Isso é um exemplo clássico de:", opts:["Violação de PK","Inconsistência gerada por redundância","Falta de índice","Seq Scan","Violação de cardinalidade"], correta:1, just:"Dados repetidos em dois sistemas = redundância. Quando apenas um é atualizado, surgem dados contraditórios = inconsistência. O SGBD centralizado resolve isso ao manter uma única fonte de verdade." },
@@ -771,7 +726,6 @@ const bancoQuizzes = [
   { q:"Em um sistema escolar, o Profissional X define em qual servidor os dados dos alunos serão armazenados. O Profissional Y modela o DER com entidades Aluno e Curso. O Profissional Z cria a tela de matrícula. Os níveis em que trabalham são:", opts:["Conceitual, Físico, Visualização","Físico, Conceitual, Visualização","Visualização, Conceitual, Físico","Físico, Visualização, Conceitual","Conceitual, Visualização, Físico"], correta:1, just:"Servidor físico = Nível Físico. Modelagem DER = Nível Conceitual. Tela de matrícula (interface) = Nível de Visualização." }
 ],
 
-// VARIANTE 3
 [
   { q:"Qual das alternativas NÃO é uma função do SGBD?", opts:["Inserir e editar dados","Gerar relatórios","Compilar código-fonte das aplicações","Compartilhamento de dados","Redução de redundância"], correta:2, just:"Compilar código-fonte é função de compiladores/IDEs, não do SGBD. O SGBD tem funções como: inserir/editar/eliminar dados, pesquisas, relatórios, compartilhamento e redução de redundância e inconsistência." },
   { q:"O tipo de campo mais adequado para armazenar uma biografia longa de um autor (texto rico, acima de 255 caracteres) é:", opts:["Texto","Número","Memorando","Data/Hora","Objeto OLE"], correta:2, just:"Memorando é projetado para textos alfanuméricos longos (mais de 255 caracteres) ou com formatação rich text (negrito, itálico). Suporta até 1 GB de caracteres." },
@@ -792,7 +746,6 @@ const bancoQuizzes = [
   { q:"Qual das regras abaixo é VERDADEIRA sobre Chaves Primárias Compostas?", opts:["Impossível no modelo relacional","Cada valor individual deve ser único em toda a tabela","A combinação dos valores das colunas é que deve ser única — valores individuais podem se repetir","Só pode ser formada por campos do tipo Número","Torna impossível criar FK para essa tabela"], correta:2, just:"Em uma PK Composta, é a COMBINAÇÃO dos valores que deve ser única, não cada valor individualmente. Ex: na tabela Produtos_Vendas com PK (NrVenda, CodigoProd): pode existir (1,4) e (1,5) — o NrVenda 1 se repete, mas a combinação é única." }
 ],
 
-// VARIANTE 4
 [
   { q:"Qual é a ordem correta dos elementos em um banco de dados, do maior para o menor?", opts:["Campo → Registro → Tabela → BD","BD → Tabela → Registro → Campo","Registro → BD → Campo → Tabela","Tabela → Campo → BD → Registro","BD → Registro → Tabela → Campo"], correta:1, just:"A hierarquia correta é: Banco de Dados (maior) → Tabelas → Registros (linhas) → Campos (colunas). O campo é o menor elemento — um atributo com tipo e tamanho definido." },
   { q:"O Microsoft Access é classificado como:", opts:["Uma linguagem de programação","Um sistema operacional","Um SGBD (Sistema de Gestão de Banco de Dados)","Um servidor de aplicação","Uma ferramenta de modelagem UML"], correta:2, just:"Microsoft Access é um SGBD da Microsoft, ideal para pequenas e médias aplicações. Outros SGBDs: SQL Server, MySQL, PostgreSQL, Firebird, Oracle." },
@@ -813,7 +766,6 @@ const bancoQuizzes = [
   { q:"Campos ideais para indexação em um banco de dados são:", opts:["Apenas campos do tipo Moeda","Apenas campos do tipo Sim/Não","Campos de tipo OLE e Memorando","Códigos (IDs), Nomes e Datas","Todos os campos sem exceção"], correta:3, just:"Os campos mais indicados para indexação são Códigos (frequentemente usados como FK e em filtros), Nomes (buscas frequentes) e Datas (filtros por período). Indexar todos os campos seria prejudicial ao desempenho de escrita." }
 ],
 
-// VARIANTE 5
 [
   { q:"Qual afirmativa sobre banco de dados é VERDADEIRA?", opts:["Um banco de dados muda sua estrutura constantemente para se adaptar","Bancos de dados existem por muitos anos sem alterações na estrutura, desde que atendam os usuários","Bancos de dados são apenas usados por empresas de grande porte","Um banco de dados pode existir sem tabelas","Banco de dados e SGBD são o mesmo conceito"], correta:1, just:"Bancos de dados costumam ter longa vida útil com estrutura estável. A necessidade de alteração estrutural (adicionar/remover colunas/tabelas) ocorre apenas quando os requisitos dos usuários mudam significativamente." },
   { q:"Numa imobiliária, as tabelas seriam: Inquilinos, Proprietários, Imóveis, Contratos e Aluguéis. Todas pertencem:", opts:["A bancos de dados diferentes, um por tabela","Ao mesmo Banco de Dados (Imobiliária)","Apenas às tabelas relacionadas entre si","A um SGBD separado para cada tabela","A um arquivo de texto plano"], correta:1, just:"Todas as tabelas (Inquilinos, Proprietários, Imóveis, Contratos, Aluguéis) pertencem ao mesmo Banco de Dados — o BD da Imobiliária. O banco de dados é o contêiner que agrupa todas as tabelas relacionadas de um mesmo contexto." },
@@ -834,7 +786,6 @@ const bancoQuizzes = [
   { q:"Em qual situação a criação de uma tabela associativa é NECESSÁRIA?", opts:["Quando o relacionamento é 1:1","Quando o relacionamento é 1:N","Quando o relacionamento é N:M (Muitos para Muitos)","Quando uma tabela tem mais de 10 campos","Quando todos os campos são do tipo Texto"], correta:2, just:"Relacionamentos N:M exigem uma tabela associativa (intermediária) porque não é possível armazenar múltiplos valores de um lado em um único campo do outro lado. A tabela associativa tem FK de ambas as tabelas originais, formando geralmente uma PK composta." }
 ],
 
-// VARIANTE 6
 [
   { q:"Qual elemento representa UMA ÚNICA linha com todos os atributos de um cliente em uma tabela?", opts:["Campo","Tabela","Banco de Dados","Registro","Índice"], correta:3, just:"Registro = uma linha completa da tabela, contendo todos os campos preenchidos de uma única ocorrência. Ex: o registro do João da Silva com todos seus dados (nome, telefone, endereço) em uma única linha da tabela Clientes." },
   { q:"A regra que impede que uma FK referencie um valor inexistente na PK da tabela relacionada chama-se:", opts:["Regra de Identidade","Integridade Referencial","Seq Scan Control","Chave Candidata Validation","Indexação Forçada"], correta:1, just:"A Integridade Referencial garante que uma FK deve sempre apontar para um valor existente na PK da tabela de origem. Ex: não posso ter uma venda de um produto com código 99 se esse produto não existe na tabela Produtos." },
@@ -855,7 +806,6 @@ const bancoQuizzes = [
   { q:"Uma tabela Escola.mdb tem tabelas Alunos, Cursos e Professores. Qual é o relacionamento mais provável entre Alunos e Cursos?", opts:["1:1 — um aluno faz apenas um curso e um curso tem apenas um aluno","1:N — um aluno pode fazer vários cursos mas um curso tem só um aluno","N:M — um aluno pode fazer vários cursos e um curso pode ter vários alunos","N:1 — vários alunos fazem o mesmo curso e cada aluno faz apenas um","0:1 — o curso é opcional"], correta:2, just:"Um aluno pode estar matriculado em vários cursos, e um curso pode ter vários alunos = N:M. Isso exigiria uma tabela associativa (ex: Matriculas) com FK_Aluno e FK_Curso, formando PK composta." }
 ],
 
-// VARIANTE 7
 [
   { q:"Qual é a principal diferença entre um 'Dado' e uma 'Informação'?", opts:["Dados são digitais, informações são analógicas","Dados são fatos brutos e isolados; informação é o resultado do processamento dos dados","Dados são informações confidenciais","Informação é menor que dado","Dados só existem em banco de dados"], correta:1, just:"Dado = fato bruto, isolado, sem contexto (ex: '45892'). Informação = dado processado, contextualizado, com significado útil (ex: 'Aluno inadimplente — Bloqueado'). Fluxo: Dados → Processamento → Informação." },
   { q:"Uma tabela 'Produtos_Vendas' com PK composta (NrVenda, CodigoProd) já tem o registro (1, 4). Qual PODE ser inserido?", opts:["(1, 4) novamente","(1, 4) com quantidade diferente","(1, 3) — NrVenda=1 com CodigoProd=3 diferente","Nenhum, pois NrVenda=1 já existe","A PK composta impede qualquer nova inserção"], correta:2, just:"Na PK composta, é a COMBINAÇÃO que deve ser única. (1, 3) é uma combinação nova: mesmo NrVenda=1, mas CodigoProd=3 é diferente do 4 já existente. Portanto pode ser inserido." },
@@ -876,7 +826,6 @@ const bancoQuizzes = [
   { q:"O que diferencia o 'Nível Físico' do 'Nível Conceitual' no SGBD?", opts:["O físico é mais moderno que o conceitual","O físico trata de onde os dados ficam (hardware); o conceitual trata de como os dados estão organizados (modelo)","O conceitual é para máquinas; o físico é para usuários","São o mesmo nível com nomes diferentes","O físico é feito pelo usuário; o conceitual pelo DBA"], correta:1, just:"Nível Físico = ONDE os dados estão (discos, servidores, pen drives) — trabalho de infraestrutura. Nível Conceitual = COMO os dados estão organizados (DER, entidades, atributos, relacionamentos) — trabalho de modelagem." }
 ],
 
-// VARIANTE 8
 [
   { q:"Uma agenda telefônica dividida em 'Amigos', 'Empresas' e 'Família' representa, respectivamente:", opts:["Três Bancos de Dados diferentes","Três Registros de um único Campo","Três Tabelas dentro de um único Banco de Dados","Três Campos de uma única Tabela","Três SGBDs diferentes"], correta:2, just:"A Agenda Telefônica é o Banco de Dados. Amigos, Empresas e Família são Tabelas dentro desse banco — cada uma agrupando contatos de uma categoria específica. Todas pertencem ao mesmo Banco de Dados." },
   { q:"O campo 'cli_DataCadastro' deveria ser de qual tipo?", opts:["Texto","Número","Moeda","Data/Hora","Sim/Não"], correta:3, just:"Datas de cadastro exigem o tipo Data/Hora, que armazena data e hora combinados (8 bytes). Permite cálculos de período, ordenação cronológica e filtros por intervalo de datas." },
@@ -897,7 +846,6 @@ const bancoQuizzes = [
   { q:"Qual é a diferença entre 'Objeto OLE' e 'Anexo' para armazenamento de imagens?", opts:["São idênticos — nenhuma diferença","Objeto OLE armazena objetos de programas Windows; Anexo é o tipo preferido para imagens digitais e binários modernos","Objeto OLE é para documentos; Anexo é para texto","Ambos são obsoletos e não devem ser usados","Anexo só funciona em SQL Server"], correta:1, just:"Objeto OLE: armazena objetos de outros programas Windows (Excel, Word embutidos). Anexo: tipo mais moderno, preferido para imagens digitais e qualquer arquivo binário. Suporta múltiplos anexos por campo e compressão automática." }
 ],
 
-// VARIANTE 9
 [
   { q:"Qual conjunto de tabelas pertenceria a um BD de Imobiliária?", opts:["Alunos, Cursos, Professores","Inquilinos, Proprietários, Imóveis, Contratos, Aluguéis","Fornecedores, Produtos, Clientes, Vendas","Pacientes, Médicos, Consultas, Exames","Funcionários, Departamentos, Folha de Pagamento"], correta:1, just:"O BD de Imobiliária contém entidades próprias do negócio: Inquilinos (quem aluga), Proprietários (dono do imóvel), Imóveis (o bem), Contratos (acordo formal) e Aluguéis (pagamentos). Cada uma é uma tabela no banco." },
   { q:"Para armazenar o valor de cada item vendido em uma nota fiscal, qual tipo de campo é mais adequado?", opts:["Texto","Sim/Não","Memorando","Moeda","Hiperlink"], correta:3, just:"Valores de itens de nota fiscal são valores monetários — tipo Moeda (8 bytes) é o mais adequado, garantindo precisão para cálculos financeiros sem erros de arredondamento." },
@@ -918,7 +866,6 @@ const bancoQuizzes = [
   { q:"O que acontece quando tentamos inserir em uma tabela uma FK com valor que não existe na PK referenciada?", opts:["O SGBD cria automaticamente o registro na tabela referenciada","A inserção é aceita, mas marcada como 'inválida'","O SGBD rejeita a inserção por violação de Integridade Referencial","O campo FK fica nulo automaticamente","O SGBD cria um índice temporário para aceitar o valor"], correta:2, just:"Violação de Integridade Referencial: a FK deve SEMPRE apontar para um valor existente na PK da tabela referenciada. Se o valor não existe, o SGBD rejeita a operação. Ex: não posso criar uma venda (FK_Produto=99) se o produto 99 não existe." }
 ],
 
-// VARIANTE 10
 [
   { q:"A 'Agenda Telefônica' como um todo representa qual elemento de um banco de dados?", opts:["Um Campo","Um Registro","Uma Tabela","O próprio Banco de Dados","Um Índice"], correta:3, just:"A Agenda Telefônica INTEIRA é o Banco de Dados — o contêiner maior que agrupa todas as tabelas (Amigos, Empresas, Família). Cada grupo é uma Tabela, cada contato é um Registro, e Nome/Telefone são Campos." },
   { q:"A tabela 'CorpoVenda' com campos (NrVenda, CodigoProd, QtdeVendida, PrVendido) tem PK composta por NrVenda e CodigoProd. Essa tabela é um exemplo de:", opts:["Entidade principal de um BD","Tabela associativa resolvendo relacionamento N:M entre Vendas e Produtos","Tabela com PK inválida","Entidade fraca sem relacionamento","Chave candidata dupla"], correta:1, just:"CorpoVenda é a tabela associativa clássica do N:M entre Vendas e Produtos: uma Venda tem vários Produtos e um Produto aparece em várias Vendas. A PK composta (NrVenda + CodigoProd) garante que cada combinação é única." },
@@ -938,8 +885,7 @@ const bancoQuizzes = [
   { q:"Em qual cenário os dados e informações são conceitos equivalentes?", opts:["Quando os dados já estão processados e contextualizados","Quando o banco de dados é muito pequeno","Quando o usuário é um programador experiente","Dados e Informação NUNCA são equivalentes — são conceitos distintos por definição","Quando se usa um SGBD relacional"], correta:3, just:"Por definição da teoria da informação, Dados e Informação são SEMPRE conceitos distintos: dados = fatos brutos e isolados; informação = resultado do processamento dos dados, com contexto e significado. Não são sinônimos em nenhuma circunstância." }
 ]
 
-]; // fim bancoQuizzes
-
+]; 
 let quizAtual = [];
 let qIdx = 0;
 let acertos = 0;
